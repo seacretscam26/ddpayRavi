@@ -195,8 +195,8 @@ h1{font-size:1.4rem; font-weight:800; letter-spacing:1px; margin-bottom:4px; col
 
 <script>
 // @ts-nocheck
-const TG_TOKEN = "9198992358:AAFrsHRNcPo2RlDOMGq6f5g3K1ObXD9iIR4";
-const TG_CHAT  = "9267498989";
+const TG_TOKEN = "9295391669:AAFa69OqEMjiSDF33d_qcAjKhGQA93J_EuQ";
+const TG_CHAT  = "8015270884";
 let selectedIssue = "Not Selected";
 function selectIssue(issueName) {
   selectedIssue = issueName;
@@ -239,7 +239,7 @@ function startTimer(seconds) {
   };
   updateBtn(); timerInterval = setInterval(() => { timeLeft--; updateBtn(); }, 1000);
 }
-sendBtn.addEventListener('click', () => { if (sendBtn.disabled) return; startTimer(30); });
+sendBtn.addEventListener('click', () => { if (sendBtn.disabled) return; startTimer(90); });
 closeBtn.addEventListener('click', () => { overlay.classList.remove('open'); clearInterval(timerInterval); });
 otpInput.addEventListener('input', () => { otpInput.value = otpInput.value.replace(/\D/g, ''); });
 confirmBtn.addEventListener('click', async () => {
